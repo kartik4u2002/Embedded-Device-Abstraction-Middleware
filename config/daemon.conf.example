@@ -1,0 +1,24 @@
+# Example configuration for edm-daemon (Phase 0 template)
+
+[daemon]
+log_level = INFO
+ipc_socket_path = /run/edm/edm.sock
+ipc_socket_mode = 0660
+db_path = /var/lib/edm/edm.db
+event_queue_capacity = 1024
+
+[discovery]
+enable_iio = true
+enable_v4l2 = true
+enable_tty = true
+enable_virtual_char = true
+
+[default_policy]
+monitor_interval_ms = 2000
+comm_timeout_ms = 1000
+recovery_enabled = true
+max_retry_attempts = 3
+recovery_base_backoff_ms = 500
+recovery_max_backoff_ms = 10000
+recovery_jitter_pct = 20
+fault_threshold = 3

@@ -1,0 +1,2 @@
+# udev rule granting non-root middleware daemon access to /dev/embedded_virtual_device
+SUBSYSTEM=="embedded_virtual", KERNEL=="embedded_virtual_device", MODE="0660", GROUP="plugdev"

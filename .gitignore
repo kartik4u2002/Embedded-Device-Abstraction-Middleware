@@ -1,0 +1,16 @@
+build/
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+.venv/
